@@ -207,6 +207,51 @@ public class Main {
         }
         System.out.println(digit);//just 10
 
+        for(int even = 0; even <=30; even =even +2){
+            System.out.println(even);
+        }
 
-    }
-}
+
+        //nested for loop (tricky)
+        for (int q =1; q <= 9; q++){
+            for (int w=1; w <= 9; w++){
+                System.out.print(q * w + " ");
+            }
+            System.out.println();
+        }
+
+
+        //for each
+        String[] names = {"newton","jam","jan","JC"};
+        for (String list : names){
+            System.out.println(list);
+        }
+
+
+        //break
+        for (int int3 = 0; int3 <=9999; int3 = int3 +3){
+            if (int3 == 18){
+                continue;// means no 18 in the output
+            }
+            if (int3 == 51){
+                break;//stops at 48 (can you other < to make it 51)
+            }
+            System.out.println(int3);
+        }
+
+
+        //Array and array length
+        int[] numbers ={1,2,3,4,5,6,7};
+        System.out.println(numbers[1]);
+
+
+
+
+
+
+
+
+
+
+            }
+        }
