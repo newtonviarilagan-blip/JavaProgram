@@ -1,3 +1,5 @@
+package Practice;
+
 public class Main {
     public static void main(String[] args) {
         //string builder
@@ -243,6 +245,7 @@ public class Main {
         //Array and array length
         int[] numbers ={1,2,3,4,5,6,7};
         System.out.println(numbers[1]);
+
 
 
 
