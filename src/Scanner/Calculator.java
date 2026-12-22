@@ -11,8 +11,7 @@ public class Calculator {
 
         do {
             System.out.println("Welcome to Java Calculator, pick one of the options.");
-            System.out.println("                               ");
-            System.out.println("1. Addition.");
+            System.out.println("\n1. Addition.");
             System.out.println("2. subtraction.");
             System.out.println("3. multiplication.");
             System.out.println("4. Division.");
@@ -86,6 +85,9 @@ public class Calculator {
                         System.out.println("answer: " + result);
                     }
                     break;
+
+                default :
+                    System.out.println("error");
 
             }
         }while (option != 8);
