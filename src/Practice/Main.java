@@ -1,4 +1,5 @@
 package Practice;
+import java.util.Scanner;
 
 public class Main {
     public static void main(String[] args) {
@@ -224,19 +225,19 @@ public class Main {
 
 
         //for each
-        String[] names = {"newton","jam","jan","JC"};
+        String[] names = {"newton"," am"," jan"," and JC"};
         for (String list : names){
-            System.out.println(list);
+            System.out.print(list);
         }
 
 
         //break
         for (int int3 = 0; int3 <=9999; int3 = int3 +3){
-            if (int3 == 18){
-                continue;// means no 18 in the output
+            if (int3 == 3){
+                continue;// it will continue after the output 3
             }
-            if (int3 == 51){
-                break;//stops at 48 (can you other < to make it 51)
+            if (int3 == 54){
+                break;//stops the iteration
             }
             System.out.println(int3);
         }
@@ -244,15 +245,49 @@ public class Main {
 
         //Array and array length
         int[] numbers ={1,2,3,4,5,6,7};
-        System.out.println(numbers[1]);
+        System.out.println(numbers[1]);//the first count in the array is always the 0
 
 
+        //bitwise
+        /*Scanner scan = new Scanner(System.in);
+
+                System.out.print("Enter a number: ");
+                int EO = scan.nextInt();
+
+                if ((EO & 1) == 0) {
+                    System.out.println(EO + " is EVEN");
+                } else {
+                    System.out.println(EO + " is ODD");
+                }*/
+
+            System.out.println(5 & 4);
+            /* 5 is 0101
+               4 is 0100
+               the AND (&) will always and only reads if the bits has the same '1' value
+             the outcome of it is 0100 (the bit value of 4) since they have the same 1s in the third bit.*/
+
+            System.out.println(10 | 40);
+            /* 10 is   1010     OR (|) just combines the values of 1s of the both numbers
+               40 is 101000
+             equals =101010 (bit of 42)
+             */
+
+        System.out.println(17 ^ 24);
+            /* 17 is 10001      XOR (^) if their bit values are different from each other, it will become = 1
+               24 is 11000      vice versa; =0
+             equals =01001
+             */
+
+        System.out.println(~100);// reverses the bit value
+
+        System.out.println(94 << 10);//Move every bit one position to the left.
+        System.out.println(-94 << 10);
 
 
+        System.out.println(67 >> 4);//Move every bit one position to the right.
+        System.out.println(-67 >> 4);
 
-
-
-
+        System.out.println(67 >>> 5);
 
 
 
