@@ -1,4 +1,4 @@
-package Codes;
+package Scanner;
 import java.util.Scanner;
 
 public class Calculator {
